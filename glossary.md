@@ -1,0 +1,185 @@
+# 《社会民主主义：架空历史》简体中文汉化术语表
+
+> 所有翻译批次必须严格遵守以下术语译名、标点规范与占位符规则。
+
+## 1. 占位符与格式规则（绝对禁止修改）
+- 所有内联标签使用 `⟦...⟧`：
+  - `⟦I:k⟧`：动态插入变量（如人名、党名、月份、数字）。**不要翻译或改动标签本身与数字 `k`**，但可以根据中文语序调整其位置（例如 `⟦I:1⟧年⟦I:0⟧` 表示年份+月份，注意 `Q.month` 的 qdisplay 已经包含“月”字如 `5月`，所以不要重复加“月”！而 `Q.advisor_action_timer` 等纯数字则需保留“个月”等量词）。
+  - `⟦M:k⟧`：内联 HTML（如带悬浮提示的党派缩写、表格标签、输入框等）。**原封不动保留 `⟦M:k⟧` 在句子中的对应位置**（参考 `hints` 中 `M:k` 的内容，如 `M:0` 是 `<span ...>SPD</span>` 已被译为 `社民党` 或相应标签，直接把 `⟦M:k⟧` 当作该名词放入句中即可！注意成对的 `⟦M:a⟧...⟦M:b⟧`（如 DDP 的开标签与 `</span>` 闭标签）必须保持开标签在前、闭标签在后且包裹正确的内容）。
+  - `⟦C:k⟧...⟦/C:k⟧`：条件文本块。**必须保留精确匹配的开闭标签 `⟦C:k⟧` 和 `⟦/C:k⟧`**，并将里面的英文内容翻译成自然流畅的中文（同时留意其在上下文句子中的衔接和空格）。
+  - `⟦E1⟧...⟦/E1⟧`：斜体强调（通常用于书名、报刊名、德语原文或强调语气，翻译时保持标签成对完整）。
+  - `⟦E2⟧...⟦/E2⟧`：加粗强调（保持标签成对完整）。
+- 行文语气：严肃、准确、富有魏玛共和国政治史临场感的现代中文历史策略文本。人名与专有名词首次或正式场合规范统一，数字、百分比、专名两边注意中文排版美感（中英文/数字间酌情留空格，如 `第 48 条`、`WTB 计划`，但不要破坏标签前后原本的拼接逻辑）。
+
+## 2. 游戏标题与核心机构/政党
+- Social Democracy: An Alternate History -> 社会民主主义：架空历史
+- SPD (Social Democratic Party of Germany) -> 社民党（德国社会民主党）
+- KPD (Communist Party of Germany) -> 德共（德国共产党）
+- Z / Center Party (Zentrum) -> 中央党
+- BVP (Bavarian People's Party) -> 巴伐利亚人民党
+- DDP (German Democratic Party) -> 民主党（德国民主党）
+- DStP (German State Party) -> 国家党（德国国家党）
+- DVP (German People's Party) -> 人民党（德国人民党）
+- DNVP (German National People's Party) -> 国家人民党（德意志民族人民党）
+- NSDAP / Nazis -> 纳粹党 / 纳粹
+- SAPD (Socialist Workers' Party of Germany) -> 社会主义工人党
+- SRPD (Social Republican Party of Germany) -> 社会共和党
+- USPD (Independent Social Democratic Party) -> 独立社会民主党
+- Independent (I) -> 无党派
+
+## 3. 社民党内部派系
+- Left -> 左翼派
+- Center (SPD faction) -> 中间派
+- Labor -> 劳工派
+- Reformist -> 改良派
+- Neorevisionist -> 新修正主义派
+- Conciliators (KPD) -> 调和派
+
+## 4. 准军事组织、工会与媒体/国际组织
+- Reichsbanner (Schwarz-Rot-Gold) -> 国旗团（黑红金国旗团）
+- Iron Front -> 钢铁阵线
+- Three Arrows -> 三箭头
+- RFB (Rotfrontkämpferbund) -> 红色阵线战士同盟（简称“红阵盟”）
+- SA (Sturmabteilung) -> 冲锋队
+- SS -> 党卫队
+- Stahlhelm -> 钢盔团
+- Reichswehr -> 国防军（魏玛国防军）
+- Prussian Police -> 普鲁士警察
+- Interior Police -> 内政部警察
+- ADGB -> 德国总工会
+- Schutzbund (Republikanischer Schutzbund) -> 共和国保卫团
+- Harzburg Front -> 哈尔茨堡阵线
+- Vorwärts -> 《前进报》
+- Die Weltbühne -> 《世界舞台》
+- Der wahre Jacob -> 《真实的雅各布》
+- Rote Fahne -> 《红旗报》
+- Comintern -> 共产国际
+- Socialist and Labour International (LSI) -> 社会主义工人国际
+- People's Party (Volkspartei) -> 全民党
+
+## 5. 政治体制、法案、会议与历史事件
+- Reichstag -> 帝国议会
+- Reichsrat -> 帝国参议院
+- Reichsbank -> 帝国银行
+- Landtag -> 州议会
+- Chancellor -> 总理
+- Reichspräsident / President -> 总统
+- Weimar Coalition -> 魏玛联盟
+- Grand Coalition -> 大联合政府
+- Popular Front -> 人民阵线
+- Left Front -> 左翼阵线
+- United Front -> 统一战线
+- Bourgeois Coalition -> 资产阶级联盟
+- Toleration -> 容忍政策
+- Caretaker government -> 看守政府
+- Minority government -> 少数派政府
+- Emergency government -> 紧急政府
+- Vote of no confidence -> 不信任投票
+- Article 48 -> 《魏玛宪法》第 48 条
+- Prussian Coup (Preußenschlag) -> 普鲁士政变
+- Blutmai -> 血腥五月
+- Panzerkreuzer -> 装甲巡洋舰
+- WTB Plan -> WTB 计划
+- Economic Democracy -> 经济民主
+- Young Plan -> 杨格计划
+- Dawes Plan -> 道威斯计划
+- Hoover Moratorium -> 胡佛延期偿付令
+- Lausanne Conference -> 洛桑会议
+- London Economic Conference -> 伦敦经济会议
+- Kellogg-Briand Pact -> 《非战公约》
+- Treaty of Versailles -> 《凡尔赛条约》
+- Customs Union -> 关税同盟
+- Black Thursday -> 黑色星期四
+- Sklarek Affair -> 斯克拉雷克丑闻案
+- Wittorf Affair -> 维托夫事件
+- Altona Bloody Sunday / Altona clashes -> 阿尔托纳血腥星期日 / 阿尔托纳冲突
+- March on Berlin -> 向柏林进军
+- Enabling Act -> 《授权法》
+- Capital strike -> 资本罢工
+- Austerity -> 紧缩政策
+
+## 6. 历史人物（标准译名）
+- Otto Braun -> 奥托·布劳恩
+- Hermann Müller -> 赫尔曼·穆勒
+- Otto Wels -> 奥托·韦尔斯
+- Rudolf Hilferding -> 鲁道夫·希法亭
+- Rudolf Breitscheid -> 鲁道夫·布赖特沙伊德
+- Carl Severing -> 卡尔·泽韦林
+- Marie Juchacz -> 玛丽·尤哈茨
+- Antonie Pfülf -> 安东妮·普菲尔夫
+- Theodor Leipart -> 特奥多尔·莱帕特
+- Siegfried Aufhäuser -> 西格弗里德·奥夫豪泽
+- Rudolf Wissell -> 鲁道夫·维塞尔
+- Wladimir Woytinsky -> 弗拉基米尔·沃伊京斯基
+- Paul Levi -> 保罗·莱维
+- Toni Sender -> 托尼·森德
+- Kurt Rosenfeld -> 库尔特·罗森费尔德
+- Max Seydewitz -> 马克斯·赛德维茨
+- Anna Siemsen -> 安娜·西姆森
+- Carlo Mierendorff -> 卡洛·米伦多夫
+- Julius Leber -> 尤利乌斯·勒贝尔
+- Kurt Schumacher -> 库尔特·舒马赫
+- Fritz Baade -> 弗里茨·巴德
+- Magnus Hirschfeld -> 马格努斯·希施菲尔德
+- Gustav Radbruch -> 古斯塔夫·拉德布鲁赫
+- Friedrich Stampfer -> 弗里德里希·施坦普弗
+- Robert Schmidt -> 罗伯特·施密特
+- Paul von Hindenburg -> 保罗·冯·兴登堡
+- Heinrich Brüning -> 海因里希·布吕宁
+- Franz von Papen -> 弗朗茨·冯·帕彭
+- Kurt von Schleicher -> 库尔特·冯·施莱歇尔
+- Wilhelm Marx -> 威廉·马克思
+- Joseph Wirth -> 约瑟夫·维尔特
+- Ludwig Kaas -> 路德维希·卡斯
+- Joseph Joos -> 约瑟夫·约斯
+- Adam Stegerwald -> 亚当·施特格瓦尔德
+- Heinrich Brauns -> 海因里希·布劳恩斯
+- Konrad Adenauer -> 康拉德·阿登纳
+- Gustav Stresemann -> 古斯塔夫·施特雷泽曼
+- Julius Curtius -> 尤利乌斯·库尔修斯
+- Paul Moldenhauer -> 保罗·莫尔登豪尔
+- Hjalmar Schacht -> 亚尔马·沙赫特
+- Wilhelm Groener -> 威廉·格勒纳
+- Otto Gessler -> 奥托·格斯勒
+- Erich Koch-Weser -> 埃里希·科赫-韦泽
+- Hermann Dietrich -> 赫尔曼·迪特里希
+- Hugo Eckener -> 胡戈·埃克纳
+- Ernst Thälmann -> 恩斯特·台尔曼
+- Willi Münzenberg -> 威利·明岑贝格
+- Adolf Hitler -> 阿道夫·希特勒
+- Hermann Göring -> 赫尔曼·戈林
+- Joseph Goebbels -> 约瑟夫·戈培尔
+- Franz Seldte -> 弗朗茨·泽尔特
+- Alfred Hugenberg -> 阿尔弗雷德·胡根贝格
+- Albert Einstein -> 阿尔伯特·爱因斯坦
+- Heinrich Mann -> 海因里希·曼
+- Carl von Ossietzky -> 卡尔·冯·奥西茨基
+- Karl Kautsky -> 卡尔·考茨基
+- Erwin Bumke -> 埃尔温·布姆克
+- Walter von Keudell -> 瓦尔特·冯·科伊德尔
+- Oskar Hergt -> 奥斯卡·黑格特
+- Martin Schiele -> 马丁·席勒
+- Andreas Hermes -> 安德烈亚斯·赫尔墨斯
+- Heinrich Köhler -> 海因里希·克勒
+- Engelbert Dollfuss -> 恩格尔伯特·陶尔斐斯
+- Walter Großmann -> 瓦尔特·格罗斯曼
+
+## 7. 游戏机制与选民群体
+- Resources -> 党内资源 / 资源
+- Budget -> 财政预算 / 预算
+- Dissent -> 不满度
+- Coalition Dissent -> 执政联盟不满度
+- Support for the Republic / Pro-Republic -> 共和国支持率
+- Militancy -> 武装度
+- Loyalty -> 忠诚度
+- Party Affairs -> 党务
+- Government Affairs -> 政务
+- Advisor -> 顾问
+- Workers -> 工人
+- Old Middle Class -> 旧中产阶级
+- New Middle Class -> 新中产阶级
+- Rural -> 农村选民
+- Unemployed -> 失业者
+- Catholics -> 天主教徒
+- Historical mode -> 历史模式
+- Easy / Normal / Hard -> 简单 / 普通 / 困难

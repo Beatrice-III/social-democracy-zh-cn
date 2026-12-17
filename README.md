@@ -10,13 +10,14 @@
 - **全量文本汉化**：完整汉化全游戏 **1,141** 个场景、**3,671** 条剧情与事件文本、**8** 组状态刻度（`qdisplays`）、资料馆统计图表、选举结果表头与选项界面。
 - **内置三语自由切换**：默认进入**简体中文**，可在游戏右上角 **选项（Options）** 中随时切换回 **English** 或 **Deutsch**。
 - **零侵入 & 存档完全兼容**：保留原版游戏逻辑与存档前缀（`SocialDemocracyAnAlternateHistory`），**兼容原有存档、Steam 成就与 Steam 云存档**。
+- **魏玛报刊典藏排版（v1.1.0）**：针对简体中文重构双栏魏玛报刊典藏版式，启用现代等宽数字（修复 Georgia 衬线旧体数字显示问题）、楷体引文框与 `2em` 正文首行缩进；左侧状态栏重构为政党色彩标签、派系能力卡片与选民分组卡片；完善浅色/暗夜深色双主题与选项/存档弹窗排版。
 - **零外部依赖一键安装**：补丁包基于 Windows 自带 PowerShell + .NET 编写的 ASAR 注入脚本，无需安装 Python 或 Node.js，不会夹带原版音乐与图片素材。
 
 ---
 
 ## 使用方法（Windows Steam 版）
 
-1. 前往本仓库右侧 [**Releases**](https://github.com/Beatrice-III/social-democracy-zh-cn/releases) 下载最新压缩包 `SocialDemocracy-ZH-CN-v1.0.0.zip`。
+1. 前往本仓库右侧 [**Releases**](https://github.com/Beatrice-III/social-democracy-zh-cn/releases) 下载最新压缩包 `SocialDemocracy-ZH-CN-v1.1.0.zip`。
 2. 将压缩包完整解压到任意文件夹（**请先退出正在运行的游戏**）。
 3. 双击运行 **`一键汉化.bat`**：
    - 脚本会自动通过 Steam 注册表与 `libraryfolders.vdf` 定位游戏目录；

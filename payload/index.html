@@ -62,8 +62,8 @@
                         <input type="radio" id="chinese" name="language" value="2" onclick="window.loadChinese();">
                     </td>
                 </tr>
-                <tr>
-                    <td> <hr> </td>
+                <tr class="opt-divider">
+                    <td colspan="7"><hr></td>
                 </tr>
                 <tr>
                     <td id="backgrounds_text">
@@ -82,12 +82,13 @@
                         <input type="radio" id="backgrounds_no" name="backgrounds" value="0" onclick="window.disableBg();">
                     </td>
                 </tr>
-                <tr>
-                    <td> <hr> </td>
+                <tr class="opt-divider">
+                    <td colspan="7"><hr></td>
                 </tr>
                 <tr>
                     <td id="event_images_text">
                         Event images:
+                    </td>
                     <td>
                         <label  class="label_on" for="images_yes">On</label>
                     </td>
@@ -101,8 +102,8 @@
                         <input type="radio" id="images_no" name="images" value="0" onclick="window.disableImages();">
                     </td>
                 </tr>
-                <tr>
-                    <td> <hr> </td>
+                <tr class="opt-divider">
+                    <td colspan="7"><hr></td>
                 </tr>
  
                 <tr>
@@ -122,8 +123,8 @@
                         <input type="radio" id="animate_no" name="animate" value="0" onclick="window.disableAnimate();">
                     </td>
                 </tr>
-                <tr>
-                    <td> <hr> </td>
+                <tr class="opt-divider">
+                    <td colspan="7"><hr></td>
                 </tr>
                 <tr>
                     <td id="music_text">
@@ -142,8 +143,8 @@
                         <input type="radio" id="audio_no" name="audio" value="0" onclick="window.disableAudio();">
                     </td>
                 </tr>
-                <tr>
-                    <td> <hr> </td>
+                <tr class="opt-divider">
+                    <td colspan="7"><hr></td>
                 </tr>
                 <tr>
                     <td id="color_scheme_text">
@@ -162,8 +163,8 @@
                         <input type="radio" id="dark_mode" name="ld_mode" value="0" onclick="window.enableDarkMode();">
                     </td>
                 </tr>
-                <tr>
-                    <td> <hr> </td>
+                <tr class="opt-divider">
+                    <td colspan="7"><hr></td>
                 </tr>
                 <tr>
                     <td id="font_size_text">
@@ -180,23 +181,14 @@
                         <span id="font_size_value"></span>
                     </td>
                 </tr>
-                <tr>
-                    <td> <hr> </td>
+                <tr class="opt-divider">
+                    <td colspan="7"><hr></td>
                 </tr>
 
                 <tr>
-                    <td>
+                    <td colspan="7" class="modal-footer-cell">
                         <button onclick="window.hideOptions();" class="close_button">Close</button>
                     </td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                   <td>
-                       <!-- TODO: disable mods for the Steam release (for now) -->
-                       <!--<button onclick="window.showMods();">Mods</button>-->
-                    </td>
-
                 </tr>
             </table>
         </div>
@@ -204,6 +196,9 @@
 
     <div id="save" class="overlay saves" style="display: none;">
         <table id="saves_table" class="overlay_top">
+            <tr class="saves-title-row">
+                <th colspan="5" id="saves_header_text">Save / Load</th>
+            </tr>
             <tr>
                 <td id="auto_save_label_0">Auto-0</td>
                 <td>
@@ -341,7 +336,7 @@
                 </td>
             </tr> 
             <tr>
-                <td>
+                <td colspan="5" class="modal-footer-cell">
                     <button onclick="dendryUI.hideSaveSlots();" class="close_button">Close</button>
                 </td>
             </tr>
@@ -360,8 +355,10 @@
     <div id='page'>
         <div id="mid_panel">
             <header>
-                <h1 id="game-title">Social Democracy: An Alternate History</h1>
-                <h2 id="game-author">Autumn Chen</h2>
+                <div class="masthead-top">
+                    <h1 id="game-title">Social Democracy: An Alternate History</h1>
+                    <h2 id="game-author">Autumn Chen</h2>
+                </div>
 
                 <div id="header-links">
                     <a id="stats-link" onclick="window.showStats();" href="#">Library</a>

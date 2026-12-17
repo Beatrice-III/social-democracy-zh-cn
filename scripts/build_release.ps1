@@ -4,7 +4,7 @@ $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $ProjRoot = Split-Path -Parent $ScriptDir
 $OutputsDir = Join-Path $ProjRoot 'outputs'
 $WorkDir = Join-Path $ProjRoot 'work'
-$StageName = 'SocialDemocracy-ZH-CN-v1.0.0'
+$StageName = 'SocialDemocracy-ZH-CN-v1.1.0'
 $StageRoot = Join-Path $WorkDir $StageName
 $ZipPath = Join-Path $OutputsDir "$StageName.zip"
 
